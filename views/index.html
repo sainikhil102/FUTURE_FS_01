@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurmadasu Sai Nikhil | Aspiring Full Stack Developer</title>
+<meta name="description" content="Portfolio of Kurmadasu Sai Nikhil, B.Tech CSE (AI &amp; ML) student and aspiring full stack developer from Hyderabad.">
+<meta property="og:title" content="Kurmadasu Sai Nikhil | Portfolio">
+<meta property="og:description" content="Full stack, AI and computer vision projects.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+<script src="js/main.js" defer></script>
+<script type="module" src="js/scene.js"></script>
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#home">SN<span>.</span></a>
+  <nav id="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="icon" aria-label="Switch light or dark mode">◐</button>
+  <button id="menu" class="icon" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>Kurmadasu<br><span class="grad">Sai Nikhil</span></h1>
+    <p class="lead">B.Tech CSE (AI &amp; ML) student and aspiring Full Stack Developer, building practical technology solutions from Hyderabad, India.</p>
+    <p class="actions">
+      <a class="btn" href="#projects">View projects</a>
+      <a class="btn ghost" href="assets/Sai_Nikhil_Resume.pdf" download>Download resume</a>
+    </p>
+  </div>
+</section>
+
+<section id="about" class="wrap">
+  <h2>About me</h2>
+  <div class="grid two">
+    <div>
+      <p>I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning. I have foundational knowledge of Python, C and Java, along with HTML, CSS and JavaScript.</p>
+      <p>I'm interested in full stack development, artificial intelligence and computer vision. My goal is to build a career in software development by applying programming fundamentals and creating AI-powered applications.</p>
+      <ul class="chips"><li>Full Stack Web Development</li><li>AI &amp; Machine Learning</li><li>Python</li><li>Software Engineering</li><li>Computer Vision</li></ul>
+    </div>
+    <div class="stats">
+      <div class="card"><strong>8.5</strong><span>CGPA</span></div>
+      <div class="card"><strong>2029</strong><span>Expected graduation</span></div>
+      <div class="card"><strong>3</strong><span>Featured projects</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="wrap">
+  <h2>Skills &amp; tech stack</h2>
+  <div class="grid three">
+    <article class="card"><h3>Languages</h3><ul class="chips"><li>Python</li><li>C</li><li>Java</li></ul></article>
+    <article class="card"><h3>Frontend</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+    <article class="card"><h3>Data &amp; libraries</h3><ul class="chips"><li>SQL</li><li>NumPy</li></ul></article>
+  </div>
+  <p class="muted soft">Soft skills: problem solving, teamwork, communication, adaptability, time management and continuous learning.</p>
+</section>
+
+<section id="projects" class="wrap">
+  <h2>Projects</h2>
+  <div class="grid three">
+    <article class="card tilt">
+      <h3>AI Virtual Mouse</h3>
+      <p>Touchless mouse control using real-time hand gesture recognition.</p>
+      <ul class="chips"><li>Python</li><li>OpenCV</li><li>PyAutoGUI</li></ul>
+      <a href="https://github.com/sainikhil102/AI-Based-Virtual-Mouse" target="_blank" rel="noopener">View code →</a>
+    </article>
+    <article class="card tilt">
+      <h3>Expense Tracker</h3>
+      <p>Full stack app to track income and expenses, with login, monthly totals and category charts.</p>
+      <ul class="chips"><li>Node.js</li><li>Express</li><li>SQLite</li><li>Chart.js</li></ul>
+      <a href="https://github.com/sainikhil102/expense-tracker" target="_blank" rel="noopener">View code →</a>
+    </article>
+    <article class="card tilt">
+      <h3>AI Resume Analyzer</h3>
+      <p>Examines resume content and identifies relevant skills and keywords for job opportunities.</p>
+      <a href="https://github.com/sainikhil102/AI-Resume-Analyzer" target="_blank" rel="noopener">View code →</a>
+    </article>
+  </div>
+</section>
+
+<section id="resume" class="wrap">
+  <h2>Resume</h2>
+  <div class="timeline">
+    <article class="card">
+      <span class="muted">From 11 December 2026 · 1 month</span>
+      <h3>Full Stack Developer Intern, Future Interns</h3>
+      <p>Practical assignments in web development, frontend design concepts, technical research and professional collaboration.</p>
+    </article>
+    <article class="card">
+      <span class="muted">Expected 2029</span>
+      <h3>B.Tech, CSE (AI &amp; ML)</h3>
+      <p>Vignan Institute of Technology &amp; Science, Deshmukhi, Hyderabad · CGPA 8.5</p>
+    </article>
+  </div>
+  <p><a class="btn" href="assets/Sai_Nikhil_Resume.pdf" download>Download resume (PDF)</a></p>
+</section>
+
+<section id="contact" class="wrap">
+  <h2>Contact me</h2>
+  <div class="grid two">
+    <div>
+      <p>Have an opportunity or a question? Send me a message.</p>
+      <!--EMAIL-->
+      <p><a href="https://github.com/sainikhil102" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/sai-nikhil-kurmadasu-61a653380" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <form id="form" class="card">
+      <label>Name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="2000"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>© 2026 Kurmadasu Sai Nikhil</footer>
+</body>
+</html>

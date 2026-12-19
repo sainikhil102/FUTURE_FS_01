@@ -1,0 +1,23 @@
+{
+  "name": "future_fs_01",
+  "version": "1.0.0",
+  "description": "Personal portfolio - Future Interns Full Stack Task 1",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.13.6",
+    "three": "^0.187.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
